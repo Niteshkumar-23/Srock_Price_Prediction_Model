@@ -1,1 +1,2 @@
-# Srock_Price_Prediction_Model
+# stock_price_prediction
+This is stock price predictor
